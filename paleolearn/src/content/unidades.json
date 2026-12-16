@@ -1,0 +1,10 @@
+[
+  { "numero": 1, "titulo": "Primeros trazos", "descripcion": "La letra humanística, la s larga, u/v, i/j y la ç", "color": "#a0522d", "lecciones": ["u1-l1", "u1-l2", "u1-l3"] },
+  { "numero": 2, "titulo": "Letra procesal", "descripcion": "Letras encadenadas y cómo separar palabras", "color": "#5b7a3a", "lecciones": ["u2-l1", "u2-l2", "u2-l3"] },
+  { "numero": 3, "titulo": "Abreviaturas comunes", "descripcion": "Contracción, suspensión, signos y letras voladas", "color": "#3f6a8a", "lecciones": ["u3-l1", "u3-l2", "u3-l3"] },
+  { "numero": 4, "titulo": "Fórmulas de documentos", "descripcion": "«Sepan quantos…», «en la ciudad de México…», «doy fee»", "color": "#8a4f7d", "lecciones": ["u4-l1"] },
+  { "numero": 5, "titulo": "Números y fechas", "descripcion": "Números romanos, cifras, años y días del mes", "color": "#b07d1a", "lecciones": ["u5-l1"] },
+  { "numero": 6, "titulo": "Nombres y lugares", "descripcion": "Nombres propios, topónimos novohispanos y tratamientos", "color": "#6b5b95", "lecciones": [] },
+  { "numero": 7, "titulo": "Renglones completos", "descripcion": "Transcribir líneas enteras de documentos reales", "color": "#2f7f7a", "lecciones": [] },
+  { "numero": 8, "titulo": "Documento completo", "descripcion": "Un documento corto con todo lo aprendido", "color": "#7a2b28", "lecciones": [] }
+]

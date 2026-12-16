@@ -1,0 +1,61 @@
+{
+  "id": "u5-l1",
+  "unidad": 5,
+  "titulo": "Números romanos",
+  "reglas": { "ij": true },
+  "ejercicios": [
+    {
+      "tipo": "lee_fecha",
+      "enunciado": "¿Qué número es?",
+      "muestra": "iiij",
+      "opciones": ["3", "4", "5", "6"],
+      "respuesta": "4",
+      "explicacion": "«iiij» = 4. Se escribía 4 con cuatro trazos y la última i alargada en j."
+    },
+    {
+      "tipo": "lee_fecha",
+      "enunciado": "¿Qué número es?",
+      "muestra": "vj",
+      "respuesta": "6",
+      "explicacion": "«vj» = 5 + 1 = 6."
+    },
+    {
+      "tipo": "lee_fecha",
+      "enunciado": "¿Qué número es?",
+      "muestra": "xiiij",
+      "opciones": ["13", "14", "16", "19"],
+      "respuesta": "14",
+      "explicacion": "«xiiij» = 10 + 4 = 14."
+    },
+    {
+      "tipo": "lee_fecha",
+      "enunciado": "¿Qué número es?",
+      "muestra": "lxxv",
+      "respuesta": "75",
+      "explicacion": "«lxxv» = 50 + 10 + 10 + 5 = 75."
+    },
+    {
+      "tipo": "lee_fecha",
+      "enunciado": "La U (calderón) separa los millares. ¿Qué cantidad es?",
+      "muestra": "3U200",
+      "opciones": ["3200", "320", "32 000", "3 y 200"],
+      "respuesta": "3200",
+      "explicacion": "El calderón (parecido a una U) marca los miles: «3U200» = 3 200."
+    },
+    {
+      "tipo": "lee_fecha",
+      "enunciado": "¿Qué fecha es?",
+      "muestra": "a diez y seis dias del mes de março de mill y quinientos y nouenta y dos años",
+      "opciones": ["16 de marzo de 1592", "16 de marzo de 1692", "6 de marzo de 1592", "16 de mayo de 1592"],
+      "respuesta": "16 de marzo de 1592",
+      "explicacion": "Los años se escribían con palabras: «mill y quinientos y nouenta y dos» = 1592."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada número con su valor",
+      "izquierdaAntigua": true,
+      "parejas": [["ij", "2"], ["vij", "7"], ["ix", "9"], ["xxj", "21"]],
+      "explicacion": "Recuerda: la última i del número se escribía como j."
+    }
+  ]
+}

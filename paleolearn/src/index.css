@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+@import '@fontsource/eb-garamond/latin-400.css';
+@import '@fontsource/eb-garamond/latin-ext-400.css';
+@import '@fontsource/eb-garamond/vietnamese-400.css';
+@import '@fontsource/im-fell-english/latin-400-italic.css';
+
+@theme {
+  --color-pergamino: #fbf6ec;
+  --color-papel: #f3e8d2;
+  --color-borde: #e2d3b5;
+  --color-tinta: #2b1d12;
+  --color-tinta-suave: #6b5541;
+  --color-sepia: #7a4b1e;
+  --color-sepia-osc: #5a3612;
+  --color-oro: #d8a031;
+  --color-oro-osc: #a87612;
+  --color-exito: #4f8a2b;
+  --color-exito-osc: #386320;
+  --color-exito-fondo: #e3f1d4;
+  --color-error: #c2412d;
+  --color-error-osc: #8f2c1d;
+  --color-error-fondo: #fbe1dc;
+  --color-casi: #c98a12;
+  --color-casi-fondo: #fdf0cf;
+  --font-antigua: 'EB Garamond', Georgia, serif;
+  --font-procesal: 'IM Fell English', Georgia, serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-pergamino);
+  color: var(--color-tinta);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+/* Botón con relieve inferior, estilo "pastilla" */
+.btn-relieve {
+  border-bottom-width: 4px;
+  transition: transform 80ms, border-bottom-width 80ms;
+}
+.btn-relieve:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+@keyframes rebote {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.animar-rebote { animation: rebote 1.6s ease-in-out infinite; }
+
+@keyframes subir {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+.animar-subir { animation: subir 180ms ease-out; }
+
+@keyframes sacudir {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.animar-sacudir { animation: sacudir 250ms ease-in-out 2; }
+
+.pb-seguro { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }

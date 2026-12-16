@@ -1,0 +1,59 @@
+{
+  "id": "u1-l2",
+  "unidad": 1,
+  "titulo": "u, v, i, j e y",
+  "reglas": {},
+  "ejercicios": [
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "En «vna», ¿qué sonido tiene la v?",
+      "muestra": "vna",
+      "opciones": ["u", "b", "v", "f"],
+      "respuesta": "u",
+      "explicacion": "Al principio de palabra se escribía v aunque sonara u: «vna» es «una». En la transcripción se conserva la v."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe respetando la grafía original",
+      "muestra": "vno",
+      "respuesta": "vno",
+      "explicacion": "La norma paleográfica conserva la grafía: se escribe «vno», no se moderniza a «uno»."
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "En «auer», ¿qué sonido tiene la u?",
+      "muestra": "auer",
+      "opciones": ["u", "b", "a", "r"],
+      "respuesta": "b",
+      "explicacion": "En medio de palabra se escribía u aunque sonara como consonante: «auer» es «haber»."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada palabra con su forma actual",
+      "izquierdaAntigua": true,
+      "parejas": [["vna", "una"], ["auer", "haber"], ["yglesia", "iglesia"], ["nueuo", "nuevo"]],
+      "explicacion": "u y v se intercambian según la posición; la y aparecía por i al inicio de palabra."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "yglesia",
+      "respuesta": "yglesia",
+      "explicacion": "La y inicial con valor de i se conserva: «yglesia»."
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "En el número «iiij», ¿qué valor tiene la j final?",
+      "muestra": "iiij",
+      "opciones": ["i", "j", "y", "l"],
+      "respuesta": "i",
+      "explicacion": "La última i de un número romano se alargaba como j: «iiij» = 4."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe respetando la grafía original",
+      "muestra": "nueuo",
+      "respuesta": "nueuo",
+      "explicacion": "Se transcribe tal cual: «nueuo». Modernizarlo («nuevo») va contra la norma."
+    }
+  ]
+}
