@@ -1,0 +1,53 @@
+{
+  "id": "u3-l3",
+  "unidad": 3,
+  "titulo": "Letras voladas",
+  "ejercicios": [
+    {
+      "tipo": "abreviatura",
+      "enunciado": "Las letras pequeñas arriba se llaman «voladas». Desata la abreviatura",
+      "texto": "Fran^co",
+      "opciones": ["Francisco", "Franco", "Francés", "Fernando"],
+      "respuesta": "Francisco",
+      "explicacion": "«Fran^co» = Fran[cis]co. La letra volada indica dónde termina la palabra."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "M^a",
+      "respuesta": ["Maria", "M[ari]a"],
+      "explicacion": "«Mª» = M[arí]a. Sin acento, como en el original."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "P^o",
+      "opciones": ["Pedro", "Pablo", "pero", "peso"],
+      "respuesta": "Pedro",
+      "explicacion": "«Pº» = P[edr]o."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "q^do",
+      "respuesta": ["quando", "q[uan]do", "cuando"],
+      "explicacion": "«q^do» = q[uan]do. En la época se escribía «quando» con q."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "p^a",
+      "respuesta": ["para", "p[ar]a"],
+      "explicacion": "«pª» = p[ar]a."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada abreviatura con su desarrollo",
+      "izquierdaAntigua": true,
+      "parejas": [["Fran^co", "Francisco"], ["M^a", "Maria"], ["P^o", "Pedro"], ["Rodrig^z", "Rodriguez"]],
+      "explicacion": "Las letras voladas suelen ser la última o las últimas letras de la palabra."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "Rodrig^z",
+      "respuesta": ["Rodriguez", "Rodrig[ue]z"],
+      "explicacion": "«Rodrig^z» = Rodrig[ue]z."
+    }
+  ]
+}

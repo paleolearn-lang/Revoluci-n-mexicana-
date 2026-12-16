@@ -1,0 +1,48 @@
+{
+  "id": "u2-l3",
+  "unidad": 2,
+  "titulo": "Repaso procesal",
+  "reglas": { "uv": true },
+  "ejercicios": [
+    {
+      "tipo": "ordena_palabras",
+      "enunciado": "Separa y ordena las palabras",
+      "muestra": "yotomasdeaguilarescriuano",
+      "estilo": "procesal",
+      "palabras": ["yo", "tomas", "de", "aguilar", "escriuano"],
+      "explicacion": "«yo tomas de aguilar escriuano»: nombre del escribano y su oficio."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe (en esta lección u y v valen igual)",
+      "muestra": "escriuano",
+      "estilo": "procesal",
+      "respuesta": "escriuano",
+      "explicacion": "«escriuano» es «escribano». Aquí se acepta «escrivano» porque la lección trata u/v como iguales."
+    },
+    {
+      "tipo": "completa_renglon",
+      "muestra": "dixo que lo oyo dezir",
+      "estilo": "procesal",
+      "renglon": "{{dixo}} que lo oyo {{dezir}}",
+      "explicacion": "«dixo que lo oyo dezir»: se conservan la x de «dixo» y la z de «dezir»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe separando las palabras",
+      "muestra": "delosdhos",
+      "estilo": "procesal",
+      "respuesta": ["de los dhos", "de los d[ich]os", "de los dichos"],
+      "explicacion": "«de los dhos»: «dhos» es la abreviatura de «dichos», que verás en la unidad 3."
+    },
+    {
+      "tipo": "ordena_palabras",
+      "enunciado": "Ordena el renglón",
+      "muestra": "rrecibioelpesodeoro",
+      "estilo": "procesal",
+      "palabras": ["rrecibio", "el", "peso", "de", "oro"],
+      "distractores": ["recibio"],
+      "explicacion": "La rr inicial se conserva: «rrecibio el peso de oro»."
+    }
+  ]
+}

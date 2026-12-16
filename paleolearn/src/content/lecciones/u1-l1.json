@@ -1,0 +1,62 @@
+{
+  "id": "u1-l1",
+  "unidad": 1,
+  "titulo": "La s larga",
+  "ejercicios": [
+    {
+      "tipo": "opcion_letra",
+      "muestra": "ſ",
+      "opciones": ["f", "s", "l", "t"],
+      "respuesta": "s",
+      "explicacion": "La s larga (ſ) se parece a la f, pero no tiene el travesaño completo."
+    },
+    {
+      "tipo": "opcion_letra",
+      "muestra": "f",
+      "opciones": ["f", "s", "l", "t"],
+      "respuesta": "f",
+      "explicacion": "En la f el travesaño cruza todo el trazo vertical; en la ſ apenas asoma a la izquierda o no existe."
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "¿Qué letra va en el hueco: «ca_a»?",
+      "muestra": "caſa",
+      "opciones": ["f", "s", "l", "z"],
+      "respuesta": "s",
+      "explicacion": "«caſa» es «casa». La ſ larga se usaba al principio y en medio de la palabra."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "ſeñor",
+      "respuesta": "señor",
+      "explicacion": "La ſ al inicio de la palabra se transcribe como s: «señor»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "ſiendo",
+      "respuesta": "siendo",
+      "explicacion": "«ſiendo» es «siendo». Si lees «fiendo», revisa el travesaño: la ſ no lo tiene."
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "¿En qué palabra la s larga está mal usada?",
+      "opciones": ["caſa", "ſeñor", "miſa", "ciudadeſ"],
+      "opcionesAntiguas": true,
+      "respuesta": "ciudadeſ",
+      "explicacion": "Al final de la palabra se escribía la s redonda: «ciudades», nunca «ciudadeſ»."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada palabra con su transcripción",
+      "izquierdaAntigua": true,
+      "parejas": [["ſanto", "santo"], ["fuente", "fuente"], ["paſo", "paso"], ["ſolo", "solo"]],
+      "explicacion": "Busca el travesaño: si cruza el trazo es f; si no, es la s larga."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "ſuceſſion",
+      "respuesta": "sucession",
+      "explicacion": "Se conserva la ortografía original: «sucession», con doble s y sin modernizar a «sucesión»."
+    }
+  ]
+}

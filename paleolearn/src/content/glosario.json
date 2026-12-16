@@ -1,0 +1,20 @@
+[
+  { "abreviatura": "q̃", "desarrollo": "que", "transcripcion": "q[ue]", "tipo": "Signo especial", "nota": "La tilde sobre la q indica letras omitidas." },
+  { "abreviatura": "dho / dha", "desarrollo": "dicho / dicha", "transcripcion": "d[ich]o / d[ich]a", "tipo": "Contracción", "nota": "Muy frecuente para referirse a algo ya mencionado." },
+  { "abreviatura": "dhos / dhas", "desarrollo": "dichos / dichas", "transcripcion": "d[ich]os / d[ich]as", "tipo": "Contracción", "nota": "" },
+  { "abreviatura": "nro / nra", "desarrollo": "nuestro / nuestra", "transcripcion": "n[uest]ro / n[uest]ra", "tipo": "Contracción", "nota": "" },
+  { "abreviatura": "sor / sra", "desarrollo": "señor / señora", "transcripcion": "s[eño]r / s[eño]ra", "tipo": "Contracción", "nota": "" },
+  { "abreviatura": "mrd", "desarrollo": "merced", "transcripcion": "m[e]r[ce]d", "tipo": "Contracción", "nota": "" },
+  { "abreviatura": "ssno / esno", "desarrollo": "escriuano", "transcripcion": "[e]s[criua]no", "tipo": "Contracción", "nota": "Escribano; se conserva la grafía «escriuano»." },
+  { "abreviatura": "xpo", "desarrollo": "Christo", "transcripcion": "Xp[ist]o", "tipo": "Letras griegas", "nota": "X (ji) y P (ro) son las primeras letras de Cristo en griego." },
+  { "abreviatura": "xpiano", "desarrollo": "christiano", "transcripcion": "xp[ist]iano", "tipo": "Letras griegas", "nota": "" },
+  { "abreviatura": "V.M.", "desarrollo": "vuestra merced", "transcripcion": "V[uestra] M[erced]", "tipo": "Suspensión", "nota": "En cartas al rey puede valer «Vuestra Majestad»." },
+  { "abreviatura": "S.M.", "desarrollo": "Su Majestad", "transcripcion": "S[u] M[ajestad]", "tipo": "Suspensión", "nota": "El rey." },
+  { "abreviatura": "Fran^co", "desarrollo": "Francisco", "transcripcion": "Fran[cis]co", "tipo": "Letras voladas", "nota": "La «co» va volada sobre el renglón." },
+  { "abreviatura": "Mª", "desarrollo": "María", "transcripcion": "M[arí]a", "tipo": "Letras voladas", "nota": "" },
+  { "abreviatura": "Pº", "desarrollo": "Pedro", "transcripcion": "P[edr]o", "tipo": "Letras voladas", "nota": "" },
+  { "abreviatura": "q^do", "desarrollo": "quando", "transcripcion": "q[uan]do", "tipo": "Letras voladas", "nota": "" },
+  { "abreviatura": "p^a", "desarrollo": "para", "transcripcion": "p[ar]a", "tipo": "Letras voladas", "nota": "" },
+  { "abreviatura": "Rodrig^z", "desarrollo": "Rodríguez", "transcripcion": "Rodrig[ue]z", "tipo": "Letras voladas", "nota": "Lo mismo con Gonçalez (Glz), Fernandez (Frz)." },
+  { "abreviatura": "U", "desarrollo": "mil (calderón)", "transcripcion": "3U200 = 3 200", "tipo": "Cifras", "nota": "Signo parecido a una U que separa los millares." }
+]

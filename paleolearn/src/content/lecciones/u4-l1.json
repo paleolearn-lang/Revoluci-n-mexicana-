@@ -1,0 +1,84 @@
+{
+  "id": "u4-l1",
+  "unidad": 4,
+  "titulo": "Sepan quantos",
+  "reglas": {
+    "uv": true
+  },
+  "ejercicios": [
+    {
+      "tipo": "completa_renglon",
+      "muestra": "Sepan q^tos esta carta vieren",
+      "renglon": "Sepan {{quantos}} esta carta {{vieren}}",
+      "explicacion": "«Sepan q^tos esta carta vieren» = «Sepan q[uan]tos…», fórmula que abre muchas escrituras: «sepan todos los que vean esta escritura».",
+      "estilo": "procesal"
+    },
+    {
+      "tipo": "ordena_palabras",
+      "enunciado": "Ordena la fórmula",
+      "muestra": "comoyoJuandeRiberavezinodestaciudad",
+      "palabras": [
+        "como",
+        "yo",
+        "Juan",
+        "de",
+        "Ribera",
+        "vezino",
+        "desta",
+        "ciudad"
+      ],
+      "explicacion": "Tras la fórmula inicial viene quien otorga: nombre y vecindad («vezino desta ciudad»).",
+      "estilo": "procesal"
+    },
+    {
+      "tipo": "completa_renglon",
+      "muestra": "enlaciudaddemexicoadiezdiasdelmesdemarço",
+      "renglon": "en la {{ciudad}} de Mexico a diez dias del {{mes}} de {{março}}",
+      "explicacion": "La data (lugar y fecha) aparece al principio o al final del documento. Ojo: «março» con ç.",
+      "estilo": "procesal"
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "¿Qué significa «doy fee»?",
+      "muestra": "doy fee",
+      "opciones": [
+        "el escribano certifica",
+        "se paga una cuota",
+        "se jura ante Dios",
+        "termina una carta"
+      ],
+      "respuesta": "el escribano certifica",
+      "explicacion": "Con «doy fee» el escribano certifica que lo escrito es verdad. «fee» se escribe con doble e."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe la fórmula final",
+      "muestra": "en testimo^o de verdad",
+      "respuesta": [
+        "en testimonio de verdad",
+        "en testimo[ni]o de verdad"
+      ],
+      "explicacion": "«en testimo^o de verdad» = en testimo[ni]o de verdad; precede a la firma y el signo del escribano.",
+      "estilo": "procesal"
+    },
+    {
+      "tipo": "ordena_palabras",
+      "enunciado": "Ordena el renglón",
+      "muestra": "antemiTomasdeAguilarssnopublico",
+      "palabras": [
+        "ante",
+        "mi",
+        "Tomas",
+        "de",
+        "Aguilar",
+        "escriuano",
+        "publico"
+      ],
+      "distractores": [
+        "escribano"
+      ],
+      "explicacion": "«ante mi … ssno publico»: «ssno» es escriuano. El escribano da fe de que el acto pasó ante él.",
+      "estilo": "procesal"
+    }
+  ]
+}

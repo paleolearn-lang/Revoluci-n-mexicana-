@@ -1,0 +1,26 @@
+{
+  "aviso": "Por ahora no hay imágenes de documentos reales. Todas las muestras de las lecciones son ejemplos generados con fuentes de estilo antiguo y aparecen marcadas como «Ejemplo».",
+  "recursos": [
+    {
+      "recurso": "Fuente EB Garamond (muestras de letra humanística)",
+      "autor": "Georg Duffner y Octavio Pardo, a partir de los tipos de Claude Garamont",
+      "licencia": "SIL Open Font License 1.1",
+      "fuente": "Google Fonts / Fontsource",
+      "url": "https://fontsource.org/fonts/eb-garamond"
+    },
+    {
+      "recurso": "Fuente IM Fell English, cursiva (aproximación a la letra procesal)",
+      "autor": "Igino Marini, a partir de los tipos Fell",
+      "licencia": "SIL Open Font License 1.1",
+      "fuente": "Google Fonts / Fontsource",
+      "url": "https://fontsource.org/fonts/im-fell-english",
+      "nota": "Es solo una aproximación: la letra procesal real es manuscrita y mucho más enlazada."
+    }
+  ],
+  "fuentesFuturas": [
+    "PARES – Portal de Archivos Españoles",
+    "Biblioteca Digital Hispánica (BNE)",
+    "Biblioteca Digital Mundial",
+    "Archivo General de la Nación (México)"
+  ]
+}

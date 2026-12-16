@@ -1,0 +1,52 @@
+{
+  "id": "u3-l1",
+  "unidad": 3,
+  "titulo": "Abreviaturas por contracción",
+  "ejercicios": [
+    {
+      "tipo": "abreviatura",
+      "texto": "dho",
+      "opciones": ["dicho", "derecho", "dho", "dado"],
+      "respuesta": "dicho",
+      "explicacion": "Contracción: se quitan las letras de en medio. «dho» = d[ich]o."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "dha",
+      "respuesta": ["dicha", "d[ich]a"],
+      "explicacion": "«dha» = d[ich]a. Se puede escribir con o sin corchetes."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "nro",
+      "opciones": ["nuestro", "numero", "negro", "nuevo"],
+      "respuesta": "nuestro",
+      "explicacion": "«nro» = n[uest]ro."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "sor",
+      "respuesta": ["señor", "s[eño]r"],
+      "explicacion": "«sor» = s[eño]r. Conserva la ñ."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "mrd",
+      "respuesta": ["merced", "m[e]r[ce]d"],
+      "explicacion": "«mrd» = m[e]r[ce]d. En muchas abreviaturas solo quedan las consonantes."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada abreviatura con su desarrollo",
+      "izquierdaAntigua": true,
+      "parejas": [["dho", "dicho"], ["nro", "nuestro"], ["sor", "señor"], ["ssno", "escriuano"]],
+      "explicacion": "«ssno» es una forma frecuente de «escriuano» (escribano)."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "ssno",
+      "respuesta": ["escriuano", "escrivano", "escribano", "[e]s[criua]no"],
+      "explicacion": "«ssno» = escriuano. En la transcripción se prefiere la grafía de la época: «escriuano»."
+    }
+  ]
+}

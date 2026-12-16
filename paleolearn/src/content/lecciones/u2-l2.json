@@ -1,0 +1,53 @@
+{
+  "id": "u2-l2",
+  "unidad": 2,
+  "titulo": "Letras dobles",
+  "ejercicios": [
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "En la procesal, la rr al principio de palabra…",
+      "muestra": "Rrodrigo",
+      "estilo": "procesal",
+      "opciones": ["suena como r fuerte", "es un error del escribano", "suena doble", "indica abreviatura"],
+      "respuesta": "suena como r fuerte",
+      "explicacion": "La rr inicial solo marca la r fuerte. Se transcribe como está escrita: «Rrodrigo»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "Rrodrigo",
+      "estilo": "procesal",
+      "respuesta": "Rrodrigo",
+      "explicacion": "Se conserva la doble r inicial: «Rrodrigo»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "ffrancisco",
+      "estilo": "procesal",
+      "respuesta": "ffrancisco",
+      "explicacion": "La ff inicial equivale a una F mayúscula, pero se transcribe tal cual: «ffrancisco»."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada palabra con su forma actual",
+      "izquierdaAntigua": true,
+      "parejas": [["ffecho", "hecho"], ["Rrey", "Rey"], ["esso", "eso"], ["onrra", "honra"]],
+      "explicacion": "Las letras dobles eran frecuentes al inicio o en medio de palabra; no siempre sonaban dobles."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "esso",
+      "estilo": "procesal",
+      "respuesta": "esso",
+      "explicacion": "«esso» conserva la doble s del original."
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "¿Cuál es la transcripción correcta según la norma paleográfica?",
+      "muestra": "ffecho",
+      "estilo": "procesal",
+      "opciones": ["ffecho", "fecho", "hecho", "Fecho"],
+      "respuesta": "ffecho",
+      "explicacion": "La transcripción paleográfica respeta el original: «ffecho»."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "u1-l3",
+  "unidad": 1,
+  "titulo": "La ç y otras grafías",
+  "ejercicios": [
+    {
+      "tipo": "opcion_letra",
+      "muestra": "ç",
+      "opciones": ["c", "ç", "g", "z"],
+      "respuesta": "ç",
+      "explicacion": "La ç (c con cedilla) sonaba como una s o z suave. Se conserva al transcribir."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "coraçon",
+      "respuesta": "coraçon",
+      "explicacion": "Se conserva la ç y no se agrega acento: «coraçon»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "fuerça",
+      "respuesta": "fuerça",
+      "explicacion": "«fuerça» se transcribe con ç, igual que en el original."
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "En «dixo», ¿cómo se transcribe la x?",
+      "muestra": "dixo",
+      "opciones": ["x", "j", "s", "ks"],
+      "respuesta": "x",
+      "explicacion": "La x representaba un sonido parecido a «sh». Se transcribe x: «dixo», nunca «dijo»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "dexar",
+      "respuesta": "dexar",
+      "explicacion": "«dexar» (dejar) conserva su x original."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada palabra con su forma actual",
+      "izquierdaAntigua": true,
+      "parejas": [["çiudad", "ciudad"], ["dixo", "dijo"], ["plaça", "plaza"], ["Mexico", "México"]],
+      "explicacion": "La ç y la x antiguas tienen hoy otras grafías, pero al transcribir se conservan."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "muestra": "çiudad",
+      "respuesta": "çiudad",
+      "explicacion": "La ç también aparecía ante e, i: «çiudad». Se conserva."
+    }
+  ]
+}

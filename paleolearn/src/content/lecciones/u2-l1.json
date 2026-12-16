@@ -1,0 +1,57 @@
+{
+  "id": "u2-l1",
+  "unidad": 2,
+  "titulo": "Separar palabras",
+  "ejercicios": [
+    {
+      "tipo": "ordena_palabras",
+      "enunciado": "La letra procesal encadena las palabras. Sepáralas en orden",
+      "muestra": "enlaciudaddemexico",
+      "estilo": "procesal",
+      "palabras": ["en", "la", "ciudad", "de", "mexico"],
+      "explicacion": "En la procesal la pluma casi no se levanta: «enlaciudaddemexico» es «en la ciudad de mexico»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe separando las palabras",
+      "muestra": "dela",
+      "estilo": "procesal",
+      "respuesta": "de la",
+      "explicacion": "Preposición y artículo solían ir unidos: «dela» se transcribe «de la»."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe separando las palabras",
+      "muestra": "enel",
+      "estilo": "procesal",
+      "respuesta": "en el",
+      "explicacion": "«enel» se separa en «en el»."
+    },
+    {
+      "tipo": "opcion_letra",
+      "enunciado": "¿Cómo se separa «quel»?",
+      "muestra": "quel",
+      "estilo": "procesal",
+      "opciones": ["que el", "quel", "qu el", "que l"],
+      "respuesta": "que el",
+      "explicacion": "«quel» es la unión de «que» y «el» con la e embebida. Se transcribe «que el» o «q[ue] el» según la norma."
+    },
+    {
+      "tipo": "ordena_palabras",
+      "enunciado": "Ordena el renglón",
+      "muestra": "alosvezinosdestaciudad",
+      "estilo": "procesal",
+      "palabras": ["a", "los", "vezinos", "desta", "ciudad"],
+      "distractores": ["de", "esta"],
+      "explicacion": "«desta» (de esta) se conserva unido porque así era la forma de la época."
+    },
+    {
+      "tipo": "transcribe_palabra",
+      "enunciado": "Transcribe separando las palabras",
+      "muestra": "alos",
+      "estilo": "procesal",
+      "respuesta": "a los",
+      "explicacion": "«alos» se separa en «a los»."
+    }
+  ]
+}

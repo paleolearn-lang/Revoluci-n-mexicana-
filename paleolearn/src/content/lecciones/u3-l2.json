@@ -1,0 +1,47 @@
+{
+  "id": "u3-l2",
+  "unidad": 3,
+  "titulo": "Suspensión y signos",
+  "ejercicios": [
+    {
+      "tipo": "abreviatura",
+      "texto": "q̃",
+      "respuesta": ["que", "q[ue]"],
+      "explicacion": "La tilde sobre la q indica que faltan letras: que."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "V.M.",
+      "opciones": ["vuestra merced", "vuestro mandato", "villa de México", "vuestra madre"],
+      "respuesta": "vuestra merced",
+      "explicacion": "«V.M.» = vuestra merced, tratamiento de cortesía. En cartas al rey puede ser «Vuestra Majestad»: el contexto lo decide."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "S.M.",
+      "opciones": ["Su Majestad", "Santa María", "Su Merced", "San Miguel"],
+      "respuesta": "Su Majestad",
+      "explicacion": "«S.M.» = Su Majestad, es decir, el rey."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "xpo",
+      "respuesta": ["Cristo", "Christo", "Xp[ist]o"],
+      "explicacion": "«xpo» viene de las letras griegas ji (X) y ro (P): Christo."
+    },
+    {
+      "tipo": "abreviatura",
+      "texto": "xpiano",
+      "opciones": ["cristiano", "español", "escribano", "experto"],
+      "respuesta": "cristiano",
+      "explicacion": "Igual que en «xpo», «xp» representa «Christ»: xp[ist]iano = christiano."
+    },
+    {
+      "tipo": "une_parejas",
+      "enunciado": "Une cada abreviatura con su desarrollo",
+      "izquierdaAntigua": true,
+      "parejas": [["q̃", "que"], ["V.M.", "vuestra merced"], ["S.M.", "Su Majestad"], ["xpo", "Christo"]],
+      "explicacion": "La tilde, los puntos y las letras griegas son señales de abreviatura."
+    }
+  ]
+}
