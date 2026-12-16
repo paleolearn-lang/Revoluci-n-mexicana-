@@ -3,6 +3,7 @@ import { useMemo, useRef, useState, type FormEvent } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import BarraProgreso from '../components/BarraProgreso'
 import BotonPrincipal from '../components/BotonPrincipal'
+import Confirmacion from '../components/Confirmacion'
 import Retroalimentacion from '../components/Retroalimentacion'
 import SinVidas from '../components/SinVidas'
 import Vidas from '../components/Vidas'
@@ -71,6 +72,7 @@ function Sesion({ items, practica, leccionId, repaso }: PropsSesion) {
   const [errores, setErrores] = useState(0)
   const [fin, setFin] = useState<DatosResultado | null>(null)
   const [sinVidas, setSinVidas] = useState(false)
+  const [confirmarSalida, setConfirmarSalida] = useState(false)
   const inicio = useRef(Date.now())
 
   const idx = cola[pos]
@@ -128,7 +130,7 @@ function Sesion({ items, practica, leccionId, repaso }: PropsSesion) {
 
   const salir = () => {
     if (pos === 0 && !resultado) return navegar('/')
-    if (window.confirm('¿Salir de la lección? Perderás el avance de esta sesión.')) navegar('/')
+    setConfirmarSalida(true)
   }
 
   if (sinVidas) return <SinVidas />
@@ -175,6 +177,16 @@ function Sesion({ items, practica, leccionId, repaso }: PropsSesion) {
           </div>
         )}
       </footer>
+      <Confirmacion
+        abierto={confirmarSalida}
+        titulo="¿Salir de la lección?"
+        texto="Perderás el avance de esta sesión."
+        cancelar="Seguir aprendiendo"
+        aceptar="Salir"
+        peligro
+        onCancelar={() => setConfirmarSalida(false)}
+        onAceptar={() => navegar('/')}
+      />
     </form>
   )
 }

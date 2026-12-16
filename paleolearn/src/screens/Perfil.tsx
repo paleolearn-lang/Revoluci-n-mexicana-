@@ -1,5 +1,7 @@
 // Perfil: racha, XP total, meta diaria y actividad de la semana.
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import Confirmacion from '../components/Confirmacion'
 import BarraProgreso from '../components/BarraProgreso'
 import Estadistica from '../components/Estadistica'
 import Mascota from '../components/Mascota'
@@ -18,9 +20,7 @@ export default function Perfil() {
   const maxSemana = Math.max(s.metaDiaria, ...semana.map((d) => s.xpPorDia[d] ?? 0))
   const hechas = ordenLecciones.filter((id) => s.completadas[id]).length
 
-  const reiniciar = () => {
-    if (window.confirm('¿Borrar todo tu progreso? No se puede deshacer.')) s.reiniciar()
-  }
+  const [confirmar, setConfirmar] = useState(false)
 
   return (
     <Pantalla>
@@ -97,11 +97,24 @@ export default function Perfil() {
           <Link to="/creditos" className="block font-bold text-sepia underline">
             Créditos de las imágenes y fuentes
           </Link>
-          <button type="button" onClick={reiniciar} className="text-sm font-semibold text-error">
+          <button type="button" onClick={() => setConfirmar(true)} className="text-sm font-semibold text-error">
             Reiniciar progreso
           </button>
         </div>
       </div>
+      <Confirmacion
+        abierto={confirmar}
+        titulo="¿Borrar todo tu progreso?"
+        texto="Se pierden tu XP, tu racha y las lecciones completadas. No se puede deshacer."
+        cancelar="Cancelar"
+        aceptar="Borrar progreso"
+        peligro
+        onCancelar={() => setConfirmar(false)}
+        onAceptar={() => {
+          s.reiniciar()
+          setConfirmar(false)
+        }}
+      />
     </Pantalla>
   )
 }
